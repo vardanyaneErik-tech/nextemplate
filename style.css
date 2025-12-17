@@ -1,0 +1,705 @@
+body {
+	margin: 0;
+	padding: 0;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+:root{
+	--font: "Manrope", sans-serif;
+	--color: rgb(41, 58, 29);
+	--bgcolor: rgb(206, 150, 30);
+}
+
+.header_1 {
+	/* border: 1px solid; */
+	width: 100%;
+	height: 70px;
+	padding: 0 100px;
+	display: flex;
+}
+
+.icon {
+	/* border: 1px solid; */
+	width: 50%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+}
+
+.icon span {
+	font-size: 27px;
+	font-weight: 500;
+	font-family: var(--font);
+}
+
+.form {
+	/* border: 1px solid; */
+	width: 70%;
+	height: 100%;
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.form i {
+	font-size: 30px;
+	cursor: pointer;
+	user-select: none;
+}
+
+.keep {
+	/* border: 1px solid; */
+	width: 100%;
+	height: 100%;
+	position: fixed;
+	background: rgba(0, 0, 0, 0.7);
+	left: 0;
+	top: 0;
+	z-index: 10;
+	opacity: 0;
+	pointer-events: none;
+	transition: 0.7s;
+}
+.keep.active {
+	opacity: 1;
+	pointer-events: all;
+}
+.keep.active .load {
+	transform: translateX(0);
+}
+.load {
+	/* border: 1px solid; */
+	width: 300px;
+	height: 100%;
+	padding: 40px 0;
+	list-style: none;
+	background: rgba(0, 0, 0, 0.8);
+	position: fixed;
+	top: 0;
+	left: 0;
+	transform: translateX(-100%);
+	transition: transform 0.5s ease;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 15px;
+}
+.load li a{
+	font-size: 20px;
+	color: white;
+	font-family: var(--font);
+	text-decoration: none;
+}
+.load li a:hover{
+	color: rgb(207, 207, 207);
+}
+.load1{
+	border: 0;
+	width: 73%;
+	height: 30px;
+	margin-bottom: 10px;
+	background: none;
+	display: flex;
+	justify-content: flex-end;
+}
+.load1 i{
+	font-size: 30px;
+	color: white;
+}
+
+
+.header_2{
+	/* border: 1px solid; */
+	width: 100%;
+	height: 100vh;
+	background: url(https://t3.ftcdn.net/jpg/13/92/48/46/360_F_1392484618_GbLeU5A3AhIQf7XvAmUgd6AieykQJ9o5.jpg);
+	background-size: 100% 100%;
+	overflow-x: hidden;
+}
+.thefirst{
+	width: 100%;
+	height: 100%;
+	background: rgba(0, 0, 0, 0.2);
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+	padding-right: 100px;
+}
+.your{
+	/* border: 1px solid; */
+	width: 600px;
+	height: fit-content;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	animation: slideFromRight 0.5s ease-out forwards;
+}
+@keyframes slideFromRight {
+	from {
+		transform: translateX(50%);
+		opacity: 0;
+	}
+	to {
+		transform: translateX(0);
+		opacity: 1;
+	}
+}
+.your b{
+	font-size: 80px;
+	color: white;
+	font-family: var(--font);
+	letter-spacing: 2px;
+	line-height: 1;
+}
+.your p{
+	color: white;
+	font-size: 20px;
+	font-family: var(--font);
+	padding-top: 20px;
+	line-height: 1.6;
+	text-align: end;
+}
+
+
+.header_3{
+	/* border: 1px solid; */
+	width: 100%;
+	height: 500px;
+	background: var(--color);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.be{
+	/* border: 1px solid; */
+	width: 70%;
+	height: 78%;
+	display: flex;
+	justify-content: space-between;
+}
+.be1{
+	/* border: 1px solid; */
+	width: 32%;
+	height: 100%;
+	background: url(https://www.newhomecity.com/wp-content/uploads/2022/06/2.jpg);
+	background-size: cover;
+	background-position: right;
+}
+.be2{
+	/* border: 1px solid; */
+	width: 32%;
+	height: 100%;
+	background: url(https://www.xcel.pl/images/realizacje/Fully_Sintered/Fully-Sintered-nowoczesne-ogrodzenie_XCEL.jpg);
+	background-size: cover;
+}
+.be3{
+	/* border: 1px solid; */
+	width: 32%;
+	height: 100%;
+	background: url(https://www.aylahomesltd.com/images/01.jpg);
+	background-size: 100% 100%;
+}
+
+.header_4{
+	/* border: 1px solid; */
+	width: 100%;
+	height: fit-content;
+	padding: 60px 0;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.header_4 span{
+	font-size: 60px;
+	font-weight: 700;
+	padding-bottom: 40px;
+	color: rgb(94, 116, 80);
+	font-family: var(--font);
+}
+.born{
+	/* border: 1px solid; */
+	width: 70%;
+	height: 700px;
+	display: flex;
+}
+.born1{
+	/* border: 1px solid; */
+	width: 50%;
+	height: 100%;
+	background: url(https://i.pinimg.com/736x/0e/f0/3e/0ef03e4d38942a8b2826bdd53701f29c.jpg);
+	background-size: cover;
+	background-position: bottom;
+}
+.born2{
+	/* border: 1px solid; */
+	width: 50%;
+	height: 100%;
+	background: var(--color);
+	padding: 0 50px;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+.born2 b{
+	font-size: 40px;
+	font-family: var(--font);
+	color: var(--bgcolor);
+	line-height: 1.1;
+}
+.born2 span{
+	font-size: 20px;
+	font-family: var(--font);
+	padding-top: 20px;
+	line-height: 1.6;
+	color: var(--bgcolor);
+}
+.born2 a{
+	font-size: 20px;
+	font-family: var(--font);
+	color: var(--bgcolor);
+}
+.born3{
+	/* border: 1px solid; */
+	width: 50%;
+	margin-top: 100px;
+	height: fit-content;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.born3 b{
+	font-size: 60px;
+	font-weight: 700;
+	padding-bottom: 20px;
+	font-family: var(--font);
+}
+.born3 span{
+	font-size: 20px;
+	color: black;
+	font-family: var(--font);
+	line-height: 1.6;
+	text-align: center;
+}
+
+
+.header_5{
+	/* border: 1px solid; */
+	width: 100%;
+	height: fit-content;
+	background: var(--bgcolor);
+	padding: 70px 0;
+	box-sizing: border-box;
+	display: flex;
+	justify-content: center;
+}
+.good{
+	/* border: 1px solid; */
+	width: 70%;
+	height: 700px;
+	display: flex;
+}
+.good1{
+	/* border: 1px solid; */
+	width: 50%;
+	height: 100%;
+	background: white;
+	padding: 0 50px;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+.good1 b{
+	font-size: 40px;
+	font-family: var(--font);
+}
+.good1 span{
+	font-size: 20px;
+	font-family: var(--font);
+	padding-top: 20px;
+	line-height: 1.6;
+}
+.good1 a{
+	font-size: 20px;
+	padding-top: 40px;
+	font-family: var(--font);
+	color: black;
+}
+.good2{
+	/* border: 1px solid; */
+	width: 50%;
+	height: 100%;
+}
+.good3{
+	/* border: 1px solid; */
+	width: 100%;
+	height: 50%;
+	display: flex;
+}
+.good4{
+	/* border: 1px solid; */
+	width: 50%;
+	height: 100%;
+	background: url(https://www.aylahomesltd.com/images/Untitled5.jpg);
+	background-size: cover;
+}
+.good5{
+	/* border: 1px solid; */
+	width: 50%;
+	height: 100%;
+	background: url(https://i.pinimg.com/736x/13/35/a6/1335a678eaeac8b58a8c7113c38d1d20.jpg);
+	background-size: cover;
+}
+.good6{
+	/* border: 1px solid; */
+	width: 50%;
+	height: 100%;
+	background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd5NOAKOdz1AD6aS1eJmzsbx6FrdL4MIseBL0QxSxlr0BYDf28);
+	background-size: cover;
+}
+.good7{
+	/* border: 1px solid; */
+	width: 50%;
+	height: 100%;
+	background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfNXR2RFIjAoQK8Ko0H_AgoEs7J2Eu3b4sihoLiGrsTAuZKPWw);
+	background-size: cover;
+}
+
+
+.header_6{
+	/* border: 1px solid; */
+	width: 100%;
+	height: 400px;
+	padding: 70px 0;
+	box-sizing: border-box;
+	background: var(--color);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.goals{
+	/* border: 1px solid; */
+	width: 65%;
+	height: fit-content;
+	display: flex;
+	justify-content: space-between;
+}
+.goals1{
+	/* border: 1px solid; */
+	width: 20%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 30px;
+}
+.goals1 i{
+	font-size: 50px;
+	color: white;
+}
+.goals1 span{
+	font-size: 35px;
+	color: white;
+}
+
+
+.header_7{
+	/* border: 1px solid; */
+	width: 100%;
+	height: fit-content;
+	padding: 100px 0;
+	background: rgb(219, 219, 219);
+	box-sizing: border-box;
+	display: flex;
+	justify-content: center;
+}
+.yubi{
+	/* border: 1px solid; */
+	width: 70%;
+	height: fit-content;
+}
+.yubi b{
+	font-size: 37px;
+	font-family: var(--font);
+	line-height: 1.6;
+	font-weight: 800;
+}
+
+
+.header_8{
+    width: 100%;
+    padding: 70px 0;
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+}
+.rich{
+    width: 70%;
+    height: 500px;
+    display: flex;
+}
+.rich1{
+    width: 45%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+    opacity: 0;
+}
+.rich1 a{
+    font-size: 23px;
+    text-decoration: none;
+    font-family: var(--font);
+    color: rgb(102, 102, 102);
+}
+.rich2{
+    width: 55%;
+    height: 100%;
+    background: url(https://lirp.cdn-website.com/839b3a3f/dms3rep/multi/opt/34+Locust+Ave+59-640w.jpg);
+    background-size: cover;
+    background-position: bottom;
+    opacity: 0;
+}
+.animate-left{
+    animation: slideFromLeft 0.5s ease-out forwards;
+}
+.animate-right{
+    animation: slideFromRight 0.5s ease-out forwards;
+}
+@keyframes slideFromLeft{
+    from{
+        transform: translateX(-300px);
+        opacity: 0;
+    }
+    to{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideFromRight{
+    from{
+        transform: translateX(300px);
+        opacity: 0;
+    }
+    to{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+
+.header_9{
+	border: 1pxc solid;
+	width: 100%;
+	height: 100vh;
+	background: url(https://cdn.mos.cms.futurecdn.net/JWnHLW3qCLJNB3cE5RraVZ-1200-80.jpg);
+	background-size: 100% 100%;
+}
+.fold{
+	/* border: 1px solid; */
+	width: 100%;
+	height: 100%;
+	background: rgba(0, 0, 0, 0.3);
+}
+
+
+.header_10{
+	/* border: 1px solid; */
+	width: 100%;
+	height: fit-content;
+	padding: 60px 0;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.header_10 span{
+	font-size: 60px;
+	font-weight: 700;
+	padding-bottom: 40px;
+	color: rgb(94, 116, 80);
+	font-family: var(--font);
+}
+.bord{
+	/* border: 1px solid; */
+	width: 70%;
+	height: 700px;
+	display: flex;
+}
+.bord1{
+	/* border: 1px solid; */
+	width: 50%;
+	height: 100%;
+	background: url(https://wp-test.executivesquarepalmdale.com/wp-content/uploads/2020/09/Untitled2.jpg);
+	background-size: cover;
+	background-position: bottom;
+}
+.bord2{
+	/* border: 1px solid; */
+	width: 50%;
+	height: 100%;
+	background: rgb(52, 58, 49);
+	padding: 0 50px;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+.bord3{
+	/* border: 1px solid; */
+	width: 130px;
+	height: 130px;
+	margin-bottom: 30px;
+	border-radius: 50%;
+	background: url(https://www.aylahomesltd.com/images/Untitled51.jpg);
+	background-size: cover;
+}
+.bord2 b{
+	font-size: 40px;
+	font-family: var(--font);
+	color: var(--bgcolor);
+	line-height: 1.1;
+}
+.bord2 span{
+	font-size: 20px;
+	font-family: var(--font);
+	padding-top: 20px;
+	line-height: 1.6;
+	color: var(--bgcolor);
+}
+.bord2 a{
+	font-size: 20px;
+	font-family: var(--font);
+	color: var(--bgcolor);
+}
+
+
+.header_11{
+	/* border: 1px solid; */
+	width: 100%;
+	height: fit-content;
+	padding: 80px 0;
+	background: rgb(219, 219, 219);
+	box-sizing: border-box;
+	display: flex;
+	justify-content: center;
+}
+.love{
+	/* border: 1px solid; */
+	width: 50%;
+	height: fit-content;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 25px;
+}
+.love b{
+	font-size: 40px;
+	font-family: var(--font);
+}
+.love span{
+	font-size: 20px;
+	font-family: var(--font);
+	line-height: 1.6;
+	text-align: center;
+}
+.love a button{
+	border: 1px solid;
+	padding: 13px 50px;
+	font-size: 20px;
+	font-family: var(--font);
+	background: none;
+	margin-top: 15px;
+	cursor: pointer;
+}
+
+
+.header_12{
+	/* border: 1px solid; */
+	width: 100%;
+	height: fit-content;
+	padding: 70px 0;
+	box-sizing: border-box;
+	background: var(--color);
+	display: flex;
+	justify-content: center;
+}
+.mon{
+	/* border: 1px solid; */
+	width: 70%;
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+}
+.mon span{
+	font-size: 20px;
+	font-family: var(--font);
+	text-align: center;
+	color: white;
+}
+.mon1{
+	/* border: 1px solid; */
+	width: 100%;
+	height: fit-content;
+	display: flex;
+	justify-content: space-between;
+}
+.mon1 a{
+	text-decoration: none;
+	color: white;
+	font-family: var(--font);
+	font-size: 20px;
+}
+.mon1 a:hover{
+	color: rgb(207, 207, 207);
+}
+.mon2{
+	/* border: 1px solid; */
+	width: 100%;
+	height: fit-content;
+	display: flex;
+	justify-content: center;
+	gap: 20px;
+}
+.mon2 i{
+	color: white;
+	font-size: 25px;
+}
+
+
+.header_13{
+	/* border: 1px solid; */
+	width: 100%;
+	height: fit-content;
+	background: rgb(52, 58, 49);
+	padding: 43px 0;
+	box-sizing: border-box;
+	display: flex;
+	justify-content: center;
+	gap: 7px;
+}
+.header_13 a{
+	color: rgb(180, 214, 159);
+	font-family: var(--font);
+	font-size: 15px;
+}
+.header_13 a:hover{
+	color: rgb(207, 207, 207);
+	text-decoration: none;
+}
+.header_13 span{
+	color: white;
+	font-family: var(--font);
+	font-size: 15px;
+}

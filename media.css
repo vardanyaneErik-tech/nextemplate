@@ -1,0 +1,1542 @@
+@media(max-width: 1440px){
+    .be{
+        /* border: 1px solid; */
+        width: 80%;
+        height: 78%;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .born{
+        /* border: 1px solid; */
+        width: 80%;
+        height: 700px;
+        display: flex;
+    }
+    .born2 b{
+        font-size: 35px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+        line-height: 1.1;
+    }
+    .born3{
+        /* border: 1px solid; */
+        width: 70%;
+        margin-top: 100px;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .good{
+        /* border: 1px solid; */
+        width: 80%;
+        height: 700px;
+        display: flex;
+    }
+
+    .goals{
+        /* border: 1px solid; */
+        width: 75%;
+        height: fit-content;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .yubi{
+        /* border: 1px solid; */
+        width: 80%;
+        height: fit-content;
+    }
+    .yubi b{
+        font-size: 33px;
+        font-family: var(--font);
+        line-height: 1.6;
+        font-weight: 800;
+    }
+
+    .rich{
+        width: 80%;
+        height: 500px;
+        display: flex;
+    }
+
+    .bord{
+        /* border: 1px solid; */
+        width: 80%;
+        height: 700px;
+        display: flex;
+    }
+
+    .mon{
+        /* border: 1px solid; */
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+}
+@media(max-width: 1200px){
+    .header_4{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        padding: 50px 0;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .header_4 span{
+        font-size: 50px;
+        font-weight: 700;
+        padding-bottom: 40px;
+        color: rgb(94, 116, 80);
+        font-family: var(--font);
+    }
+    .born{
+        /* border: 1px solid; */
+        width: 80%;
+        height: 600px;
+        display: flex;
+    }
+    .born2 b{
+        font-size: 30px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+        line-height: 1.1;
+    }
+    .born2 span{
+        font-size: 16px;
+        font-family: var(--font);
+        padding-top: 20px;
+        line-height: 1.6;
+        color: var(--bgcolor);
+    }
+    .born2 a{
+        font-size: 16px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+    }
+    .born3 b{
+        font-size: 50px;
+        font-weight: 700;
+        padding-bottom: 20px;
+        font-family: var(--font);
+    }
+    .born3 span{
+        font-size: 16px;
+        color: black;
+        font-family: var(--font);
+        line-height: 1.6;
+        text-align: center;
+    }
+    
+    .rich{
+        /* border: 1px solid; */
+        width: 80%;
+        height: 400px;
+        display: flex;
+    }
+    
+    .bord{
+        /* border: 1px solid; */
+        width: 80%;
+        height: 650px;
+        display: flex;
+    }
+    .bord3{
+        /* border: 1px solid; */
+        width: 110px;
+        height: 110px;
+        margin-bottom: 30px;
+        border-radius: 50%;
+        background: url(https://www.aylahomesltd.com/images/Untitled51.jpg);
+        background-size: cover;
+    }
+    .bord2 b{
+        font-size: 30px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+        line-height: 1.1;
+    }
+    .bord2 span{
+        font-size: 16px;
+        font-family: var(--font);
+        padding-top: 20px;
+        line-height: 1.6;
+        color: var(--bgcolor);
+    }
+    .bord2 a{
+        font-size: 16px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+    }
+
+    .header_11{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        padding: 60px 0;
+        background: rgb(219, 219, 219);
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+    }
+    .love{
+        /* border: 1px solid; */
+        width: 70%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .love b{
+        font-size: 37px;
+        font-family: var(--font);
+    }
+    .love span{
+        font-size: 16px;
+        font-family: var(--font);
+        line-height: 1.6;
+        text-align: center;
+    }
+    .love a button{
+        border: 1px solid;
+        padding: 12px 45px;
+        font-size: 20px;
+        font-family: var(--font);
+        background: none;
+        margin-top: 15px;
+        cursor: pointer;
+    }
+
+    .header_12{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        padding: 50px 0;
+        box-sizing: border-box;
+        background: var(--color);
+        display: flex;
+        justify-content: center;
+    }
+    .mon span{
+        font-size: 16px;
+        font-family: var(--font);
+        text-align: center;
+        color: white;
+    }
+    .mon1 a{
+        text-decoration: none;
+        color: white;
+        font-family: var(--font);
+        font-size: 16px;
+    }
+    .mon2 i{
+        color: white;
+        font-size: 20px;
+    }
+}
+@media(max-width: 992px){
+    .be{
+        /* border: 1px solid; */
+        width: 90%;
+        height: 78%;
+        display: flex;
+        justify-content: space-between;
+    }
+    
+    .born{
+        /* border: 1px solid; */
+        width: 90%;
+        height: 600px;
+        display: flex;
+    }
+    .born2 b{
+        font-size: 25px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+        line-height: 1.1;
+    }
+    .born3{
+        /* border: 1px solid; */
+        width: 80%;
+        margin-top: 100px;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header_5{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        background: var(--bgcolor);
+        padding: 50px 0;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+    }
+    .good{
+        /* border: 1px solid; */
+        width: 90%;
+        height: 600px;
+        display: flex;
+    }
+    .good1{
+        /* border: 1px solid; */
+        width: 50%;
+        height: 100%;
+        background: white;
+        padding: 0 40px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .good1 b{
+        font-size: 35px;
+        font-family: var(--font);
+    }
+    .good1 span{
+        font-size: 16px;
+        font-family: var(--font);
+        padding-top: 20px;
+        line-height: 1.6;
+    }
+    .good1 a{
+        font-size: 16px;
+        padding-top: 40px;
+        font-family: var(--font);
+        color: black;
+    }
+
+    .goals{
+        /* border: 1px solid; */
+        width: 85%;
+        height: fit-content;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .header_7{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        padding: 70px 0;
+        background: rgb(219, 219, 219);
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+    }
+    .yubi{
+        /* border: 1px solid; */
+        width: 90%;
+        height: fit-content;
+    }
+    .yubi b{
+        font-size: 30px;
+        font-family: var(--font);
+        line-height: 1.6;
+        font-weight: 800;
+    }
+
+    .header_8{
+        width: 100%;
+        padding: 50px 0;
+        display: flex;
+        justify-content: center;
+        box-sizing: border-box;
+    }
+    .rich{
+        /* border: 1px solid; */
+        width: 90%;
+        height: 400px;
+        display: flex;
+    }
+    .rich1{
+        width: 45%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+        opacity: 0;
+    }
+    .rich1 a{
+        font-size: 20px;
+        text-decoration: none;
+        font-family: var(--font);
+        color: rgb(102, 102, 102);
+    }
+
+    .header_10{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        padding: 50px 0;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .header_10 span{
+        font-size: 50px;
+        font-weight: 700;
+        padding-bottom: 30px;
+        color: rgb(94, 116, 80);
+        font-family: var(--font);
+    }
+    .bord{
+        /* border: 1px solid; */
+        width: 90%;
+        height: 650px;
+        display: flex;
+    }
+    .bord2 b{
+        font-size: 25px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+        line-height: 1.1;
+    }
+    .bord2 span{
+        font-size: 16px;
+        font-family: var(--font);
+        padding-top: 20px;
+        line-height: 1.6;
+        color: var(--bgcolor);
+    }
+    .bord3{
+        /* border: 1px solid; */
+        width: 100px;
+        height: 100px;
+        margin-bottom: 30px;
+        border-radius: 50%;
+        background: url(https://www.aylahomesltd.com/images/Untitled51.jpg);
+        background-size: cover;
+    }
+
+    .love{
+        /* border: 1px solid; */
+        width: 85%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    .love a button{
+        border: 1px solid;
+        padding: 10px 40px;
+        font-size: 17px;
+        font-family: var(--font);
+        background: none;
+        margin-top: 15px;
+        cursor: pointer;
+    }
+
+    .mon{
+        /* border: 1px solid; */
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+    .mon span{
+        font-size: 16px;
+        font-family: var(--font);
+        text-align: center;
+        color: white;
+    }
+    .mon1 a{
+        text-decoration: none;
+        color: white;
+        font-family: var(--font);
+        font-size: 14px;
+    }
+}
+@media(max-width: 768px){
+    .header_1 {
+        /* border: 1px solid; */
+        width: 100%;
+        height: 70px;
+        padding: 0 20px;
+        display: flex;
+    }
+    .icon {
+        /* border: 1px solid; */
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+    .form {
+        /* border: 1px solid; */
+        width: fit-content;
+        height: 100%;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .header_2{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 90vh;
+        background: url(https://t3.ftcdn.net/jpg/13/92/48/46/360_F_1392484618_GbLeU5A3AhIQf7XvAmUgd6AieykQJ9o5.jpg);
+        background-size: 100% 100%;
+        overflow-x: hidden;
+    }
+    .thefirst{
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.2);
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        padding-right: 50px;
+    }
+    .your{
+        /* border: 1px solid; */
+        width: 400px;
+        height: fit-content;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        animation: slideFromRight 0.5s ease-out forwards;
+    }
+    .your b{
+        font-size: 60px;
+        color: white;
+        font-family: var(--font);
+        letter-spacing: 2px;
+        line-height: none;
+        line-height: 0.9;
+    }
+    .your p{
+        color: white;
+        font-size: 16px;
+        font-family: var(--font);
+        padding-top: 10px;
+        line-height: 1.6;
+        text-align: end;
+    }
+
+    .header_3{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        background: var(--color);
+        padding: 50px 0;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .be{
+        /* border: 1px solid; */
+        width: 90%;
+        height: fit-content;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    .be1{
+        /* border: 1px solid; */
+        width: 240px;
+        height: 400px;
+        background: url(https://www.newhomecity.com/wp-content/uploads/2022/06/2.jpg);
+        background-size: cover;
+        background-position: right;
+    }
+    .be2{
+        /* border: 1px solid; */
+        width: 240px;
+        height: 400px;
+        background: url(https://www.xcel.pl/images/realizacje/Fully_Sintered/Fully-Sintered-nowoczesne-ogrodzenie_XCEL.jpg);
+        background-size: cover;
+    }
+    .be3{
+        /* border: 1px solid; */
+        width: 240px;
+        height: 400px;
+        margin: auto;
+        background: url(https://www.aylahomesltd.com/images/01.jpg);
+        background-size: 100% 100%;
+    }
+
+    .header_4{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        padding: 40px 0;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .header_4 span{
+        font-size: 45px;
+        font-weight: 700;
+        padding-bottom: 40px;
+        color: rgb(94, 116, 80);
+        font-family: var(--font);
+    }
+     .born{
+        /* border: 1px solid; */
+        width: 90%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+    }
+    .born1{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 530px;
+        background: url(https://i.pinimg.com/736x/0e/f0/3e/0ef03e4d38942a8b2826bdd53701f29c.jpg);
+        background-size: cover;
+        background-position: bottom;
+    }
+    .born2{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 500px;
+        background: var(--color);
+        padding: 0 50px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .born2 b{
+        font-size: 25px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+        line-height: 0.7;
+    }
+    .born2 span{
+        font-size: 16px;
+        font-family: var(--font);
+        padding-top: 20px;
+        line-height: 1.6;
+        color: var(--bgcolor);
+    }
+    .born3{
+        /* border: 1px solid; */
+        width: 90%;
+        margin-top: 100px;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .born3 b{
+        font-size: 45px;
+        font-weight: 700;
+        padding-bottom: 20px;
+        font-family: var(--font);
+    }
+    .born3 span{
+        font-size: 16px;
+        color: black;
+        font-family: var(--font);
+        line-height: 1.6;
+        text-align: center;
+    }
+
+    .good{
+        /* border: 1px solid; */
+        width: 90%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+    }
+    .good1{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 400px;
+        background: white;
+        padding: 0 40px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .good2{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+    }
+    .good3{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 400px;
+        display: flex;
+    }
+    .good4{
+        /* border: 1px solid; */
+        width: 50%;
+        height: 100%;
+        background: url(https://www.aylahomesltd.com/images/Untitled5.jpg);
+        background-size: cover;
+    }
+    .good5{
+        /* border: 1px solid; */
+        width: 50%;
+        height: 100%;
+        background: url(https://i.pinimg.com/736x/13/35/a6/1335a678eaeac8b58a8c7113c38d1d20.jpg);
+        background-size: cover;
+    }
+    .good6{
+        /* border: 1px solid; */
+        width: 50%;
+        height: 100%;
+        background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd5NOAKOdz1AD6aS1eJmzsbx6FrdL4MIseBL0QxSxlr0BYDf28);
+        background-size: cover;
+    }
+    .good7{
+        /* border: 1px solid; */
+        width: 50%;
+        height: 100%;
+        background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfNXR2RFIjAoQK8Ko0H_AgoEs7J2Eu3b4sihoLiGrsTAuZKPWw);
+        background-size: cover;
+    }
+
+    .header_6{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 350px;
+        padding: 50px 0;
+        box-sizing: border-box;
+        background: var(--color);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .goals{
+        /* border: 1px solid; */
+        width: 90%;
+        height: fit-content;
+        display: flex;
+        justify-content: space-between;
+    }
+    .goals1{
+        /* border: 1px solid; */
+        width: 20%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .goals1 i{
+        font-size: 40px;
+        color: white;
+    }
+    .goals1 span{
+        font-size: 30px;
+        color: white;
+    }
+
+    .rich{
+        /* border: 1px solid; */
+        width: 90%;
+        height: 300px;
+        display: flex;
+    }
+    .rich1 a{
+        font-size: 16px;
+        text-decoration: none;
+        font-family: var(--font);
+        color: rgb(102, 102, 102);
+    }
+
+    .bord{
+        /* border: 1px solid; */
+        width: 90%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+    }
+    .bord1{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 550px;
+        background: url(https://wp-test.executivesquarepalmdale.com/wp-content/uploads/2020/09/Untitled2.jpg);
+        background-size: cover;
+        background-position: bottom;
+    }
+    .bord2{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        background: rgb(52, 58, 49);
+        padding: 90px 50px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .mon{
+        /* border: 1px solid; */
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+    .mon1{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+    .mon1 a{
+        text-decoration: none;
+        color: white;
+        font-family: var(--font);
+        font-size: 15px;
+    }
+    .header_13{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        background: rgb(52, 58, 49);
+        padding: 35px 0;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+        gap: 7px;
+    }
+}
+@media(max-width: 576px){
+     .header_2{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        background: url(https://t3.ftcdn.net/jpg/13/92/48/46/360_F_1392484618_GbLeU5A3AhIQf7XvAmUgd6AieykQJ9o5.jpg);
+        background-size: 100% 100%;
+        overflow-x: hidden;
+    }
+    .thefirst{
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.2);
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        padding: 100px 20px;
+        box-sizing: border-box;
+    }
+    .your{
+        /* border: 1px solid; */
+        width: 370px;
+        height: fit-content;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        animation: slideFromRight 0.5s ease-out forwards;
+    }
+    .your b{
+        font-size: 60px;
+        color: white;
+        font-family: var(--font);
+        letter-spacing: 2px;
+        line-height: none;
+        line-height: 0.9;
+    }
+
+    .be{
+        /* border: 1px solid; */
+        width: 90%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 50px;
+    }
+    .be1{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 400px;
+        background: url(https://www.newhomecity.com/wp-content/uploads/2022/06/2.jpg);
+        background-size: cover;
+        background-position: right;
+    }
+    .be2{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 400px;
+        background: url(https://www.xcel.pl/images/realizacje/Fully_Sintered/Fully-Sintered-nowoczesne-ogrodzenie_XCEL.jpg);
+        background-size: cover;
+    }
+    .be3{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 400px;
+        margin: 0;
+        background: url(https://www.aylahomesltd.com/images/01.jpg);
+        background-size: 100% 100%;
+    }
+
+    .header_4{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        padding: 25px 0;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .header_4 span{
+        font-size: 35px;
+        font-weight: 700;
+        padding-bottom: 30px;
+        color: rgb(94, 116, 80);
+        font-family: var(--font);
+    }
+    .born1{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 470px;
+        background: url(https://i.pinimg.com/736x/0e/f0/3e/0ef03e4d38942a8b2826bdd53701f29c.jpg);
+        background-size: cover;
+        background-position: bottom;
+    }
+     .born2{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 350px;
+        background: var(--color);
+        padding: 0 30px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+     .born2 b{
+        font-size: 25px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+        line-height: 0.7;
+    }
+    .born2 span{
+        font-size: 13px;
+        font-family: var(--font);
+        padding-top: 20px;
+        line-height: 1.5;
+        color: var(--bgcolor);
+    }
+    .born2 a{
+        font-size: 13px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+    }
+    .born3{
+        /* border: 1px solid; */
+        width: 90%;
+        height: fit-content;
+        margin-top: 25px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .born3 b{
+        font-size: 35px;
+        font-weight: 700;
+        padding-bottom: 15px;
+        font-family: var(--font);
+    }
+    .born3 span{
+        font-size: 13px;
+        color: black;
+        font-family: var(--font);
+        line-height: 1.5;
+        padding: 0!important;
+        text-align: center;
+    }
+
+    .good1{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 350px;
+        background: white;
+        padding: 0 40px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .good1 b{
+        font-size: 30px;
+        font-family: var(--font);
+    }
+    .good1 span{
+        font-size: 13px;
+        font-family: var(--font);
+        padding-top: 20px;
+        line-height: 1.6;
+    }
+    .good1 a{
+        font-size: 13px;
+        padding-top: 40px;
+        font-family: var(--font);
+        color: black;
+    }
+    .good3{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 300px;
+        display: flex;
+    }
+
+    .goals1 i{
+        font-size: 35px;
+        color: white;
+    }
+    .goals1 span{
+        font-size: 20px;
+        color: white;
+    }
+
+    .header_7{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        padding: 50px 0;
+        background: rgb(219, 219, 219);
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+    }
+    .yubi{
+        /* border: 1px solid; */
+        width: 90%;
+        height: fit-content;
+    }
+    .yubi b{
+        font-size: 25px;
+        font-family: var(--font);
+        line-height: 1.5;
+        font-weight: 800;
+    }
+
+    .rich1 a{
+        font-size: 13px;
+        text-decoration: none;
+        font-family: var(--font);
+        color: rgb(102, 102, 102);
+    }
+
+    .header_9{
+        border: 1pxc solid;
+        width: 100%;
+        height: 550px;
+        background: url(https://cdn.mos.cms.futurecdn.net/JWnHLW3qCLJNB3cE5RraVZ-1200-80.jpg);
+        background-size: 100% 100%;
+    }
+
+    .header_10{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        padding: 30px 0;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .header_10 span{
+        font-size: 35px;
+        font-weight: 700;
+        padding-bottom: 30px;
+        color: rgb(94, 116, 80);
+        font-family: var(--font);
+    }
+    .bord1{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 450px;
+        background: url(https://wp-test.executivesquarepalmdale.com/wp-content/uploads/2020/09/Untitled2.jpg);
+        background-size: cover;
+        background-position: bottom;
+    }
+    .bord2{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        background: rgb(52, 58, 49);
+        padding: 70px 30px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .bord2 b{
+        font-size: 25px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+        line-height: 1.1;
+    }
+    .bord2 span{
+        font-size: 13px;
+        font-family: var(--font);
+        padding-top: 20px;
+        line-height: 1.5;
+        color: var(--bgcolor);
+    }
+    .bord2 a{
+        font-size: 13px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+    }
+
+    .header_11{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        padding: 45px 0;
+        background: rgb(219, 219, 219);
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+    }
+    .love{
+        /* border: 1px solid; */
+        width: 90%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    .love span{
+        font-size: 13px;
+        font-family: var(--font);
+        line-height: 1.5;
+        text-align: center;
+    }
+    .love b{
+        font-size: 27px;
+        font-family: var(--font);
+    }
+    .love a button{
+        border: 1px solid;
+        padding: 9px 35px;
+        font-size: 16px;
+        font-family: var(--font);
+        background: none;
+        margin-top: 15px;
+        cursor: pointer;
+    }
+
+    .mon1{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    .mon1 a{
+        text-decoration: none;
+        color: white;
+        font-family: var(--font);
+        font-size: 14px;
+    }
+
+    .header_13{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        background: rgb(52, 58, 49);
+        padding: 30px 0;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+        gap: 7px;
+    }
+    .header_13 a{
+        color: rgb(180, 214, 159);
+        font-family: var(--font);
+        font-size: 13px;
+    }
+    .header_13 span{
+        color: white;
+        font-family: var(--font);
+        font-size: 13px;
+    }
+}
+@media(max-width: 425px){
+    .header_1 {
+        /* border: 1px solid; */
+        width: 100%;
+        height: 65px;
+        padding: 0 20px;
+        display: flex;
+    }
+    .load {
+        /* border: 1px solid; */
+        width: 270px;
+        height: 100%;
+        padding: 40px 0;
+        list-style: none;
+        background: rgba(0, 0, 0, 0.8);
+        position: fixed;
+        top: 0;
+        left: 0;
+        transform: translateX(-100%);
+        transition: transform 0.5s ease;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    .icon span {
+        font-size: 25px;
+        font-weight: 500;
+        font-family: var(--font);
+    }
+
+    .thefirst{
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.2);
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        padding: 90px 20px;
+        box-sizing: border-box;
+    }
+    .your b{
+        font-size: 50px;
+        color: white;
+        font-family: var(--font);
+        letter-spacing: 2px;
+        line-height: none;
+        line-height: 0.9;
+    }
+    .your p{
+        color: white;
+        font-size: 13px;
+        font-family: var(--font);
+        padding-top: 10px;
+        line-height: 1.4;
+        text-align: end;
+    }
+
+    .be{
+        /* border: 1px solid; */
+        width: 90%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 35px;
+    }
+
+    .header_4{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        padding: 25px 0;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .header_4 span{
+        font-size: 30px;
+        font-weight: 700;
+        padding-bottom: 30px;
+        color: rgb(94, 116, 80);
+        font-family: var(--font);
+    }
+    .born1{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 400px;
+        background: url(https://i.pinimg.com/736x/0e/f0/3e/0ef03e4d38942a8b2826bdd53701f29c.jpg);
+        background-size: cover;
+        background-position: bottom;
+    }
+     .born2{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 350px;
+        background: var(--color);
+        padding: 0 20px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+     .born2 b{
+        font-size: 20px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+        line-height: 0.7;
+    }
+    .born2 span{
+        font-size: 13px;
+        font-family: var(--font);
+        padding-top: 20px;
+        line-height: 1.5;
+        color: var(--bgcolor);
+    }
+    .born2 a{
+        font-size: 13px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+    }
+    .born3{
+        /* border: 1px solid; */
+        width: 90%;
+        height: fit-content;
+        margin-top: 25px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .born3 b{
+        font-size: 27px;
+        font-weight: 700;
+        padding-bottom: 15px;
+        font-family: var(--font);
+    }
+    .born3 span{
+        font-size: 13px;
+        color: black;
+        font-family: var(--font);
+        line-height: 1.5;
+        padding: 0!important;
+        text-align: center;
+    }
+
+    .good1{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 300px;
+        background: white;
+        padding: 0 20px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .good1 b{
+        font-size: 27px;
+        font-family: var(--font);
+    }
+    .good1 span{
+        font-size: 13px;
+        font-family: var(--font);
+        padding-top: 10px;
+        line-height: 1.5;
+    }
+    .good1 a{
+        font-size: 13px;
+        padding-top: 35px;
+        font-family: var(--font);
+        color: black;
+    }
+    .good3{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 200px;
+        display: flex;
+    }
+
+    .header_6{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 300px;
+        padding: 50px 0;
+        box-sizing: border-box;
+        background: var(--color);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .goals1 i{
+        font-size: 30px;
+        color: white;
+    }
+    .goals1 span{
+        font-size: 17px;
+        color: white;
+    }
+
+    .yubi b{
+        font-size: 20px;
+        font-family: var(--font);
+        line-height: 1.5;
+        font-weight: 800;
+    }
+
+    .rich{
+        /* border: 1px solid; */
+        width: 90%;
+        height: fit-content;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+    .rich1{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 10px;
+        opacity: 0;
+    }
+    .rich1 a{
+        font-size: 16px;
+        text-decoration: none;
+        font-family: var(--font);
+        color: rgb(102, 102, 102);
+    }
+    .rich2{
+        width: 100%;
+        height: 350px;
+        background: url(https://lirp.cdn-website.com/839b3a3f/dms3rep/multi/opt/34+Locust+Ave+59-640w.jpg);
+        background-size: cover;
+        background-position: bottom;
+        opacity: 0;
+    }
+    @keyframes slideFromTop{
+        from{
+            transform: translateY(-60px);
+            opacity: 0;
+        }
+        to{
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+
+    @keyframes slideFromBottom{
+        from{
+            transform: translateY(60px);
+            opacity: 0;
+        }
+        to{
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+    .animate-left{
+        animation: slideFromTop 0.5s ease-out forwards;
+    }
+
+    .animate-right{
+        animation: slideFromBottom 0.5s ease-out forwards;
+    }
+
+    .header_9{
+        border: 1pxc solid;
+        width: 100%;
+        height: 450px;
+        background: url(https://cdn.mos.cms.futurecdn.net/JWnHLW3qCLJNB3cE5RraVZ-1200-80.jpg);
+        background-size: 100% 100%;
+    }
+
+    .header_10 span{
+        font-size: 30px;
+        font-weight: 700;
+        padding-bottom: 30px;
+        color: rgb(94, 116, 80);
+        font-family: var(--font);
+    }
+    .bord1{
+        /* border: 1px solid; */
+        width: 100%;
+        height: 400px;
+        background: url(https://wp-test.executivesquarepalmdale.com/wp-content/uploads/2020/09/Untitled2.jpg);
+        background-size: cover;
+        background-position: bottom;
+    }
+    .bord3{
+        /* border: 1px solid; */
+        width: 90px;
+        height: 90px;
+        margin-bottom: 20px;
+        border-radius: 50%;
+        background: url(https://www.aylahomesltd.com/images/Untitled51.jpg);
+        background-size: cover;
+    }
+    .bord2{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        background: rgb(52, 58, 49);
+        padding: 50px 20px;
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .bord2 b{
+        font-size: 22px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+        line-height: 1.1;
+    }
+    .bord2 span{
+        font-size: 13px;
+        font-family: var(--font);
+        padding-top: 10px;
+        line-height: 1.5;
+        color: var(--bgcolor);
+    }
+    .bord2 a{
+        font-size: 13px;
+        font-family: var(--font);
+        color: var(--bgcolor);
+    }
+
+    .love b{
+        font-size: 25px;
+        font-family: var(--font);
+    }
+    .love a button{
+        border: 1px solid;
+        padding: 9px 35px;
+        font-size: 15px;
+        font-family: var(--font);
+        background: none;
+        margin-top: 15px;
+        cursor: pointer;
+    }
+
+    .header_13{
+        /* border: 1px solid; */
+        width: 100%;
+        height: fit-content;
+        background: rgb(52, 58, 49);
+        padding: 25px 0;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+        gap: 7px;
+    }
+}
